@@ -1,6 +1,6 @@
 # État météo — bassin de Monistrol-sur-Loire
 
-Généré le 2026-12-03 08:18 · prévisions du run `2026-12-03T08:13:18+00:00`
+Généré le 2026-12-03 19:58 · prévisions du run `2026-12-03T19:55:12+00:00`
 
 Journées météo calées 06h–06h UTC, comme les cumuls Météo-France.
 
@@ -50,20 +50,20 @@ Bilan = pluie − évapotranspiration de référence, en mm. Humidité du sol en
 
 | Point | 03/12 | 04/12 | 05/12 | 06/12 | 07/12 | 08/12 | 09/12 | 10/12 | 11/12 | 12/12 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| aurec-hermet | 0mm<br>8° | 0mm<br>9° | 0mm<br>7° | 0mm<br>3° | 0mm<br>3° | 0mm<br>4° | 0mm<br>6° | 0mm<br>6° | 0mm<br>-3° | 0mm<br>-2° |
-| bas-rochebaron | 0mm<br>7° | 0mm<br>9° | 0mm<br>8° | 0mm<br>6° | 0mm<br>3° | 0mm<br>7° | 0mm<br>8° | 0mm<br>7° | 0mm<br>-1° | 0mm<br>-1° |
-| beauzac-raide | 0mm<br>7° | 0mm<br>8° | 0mm<br>7° | 0mm<br>5° | 0mm<br>4° | 0mm<br>6° | 0mm<br>6° | 0mm<br>5° | 0mm<br>-2° | 0mm<br>-2° |
-| chambon-loire | 0mm<br>8° | 0mm<br>9° | 0mm<br>7° | 0mm<br>5° | 0mm<br>3° | 0mm<br>4° | 0mm<br>6° | 0mm<br>5° | 0mm<br>-3° | 0mm<br>-1° |
-| champeau | 0mm<br>7° | 0mm<br>8° | 0mm<br>6° | 0mm<br>4° | 0mm<br>2° | 0mm<br>5° | 0mm<br>5° | 1mm<br>5° | 0mm<br>-4° | 0mm<br>-2° |
-| chazeaux | 0mm<br>7° | 0mm<br>8° | 0mm<br>6° | 0mm<br>4° | 0mm<br>3° | 0mm<br>6° | 0mm<br>5° | 1mm<br>5° | 0mm<br>-4° | 0mm<br>-2° |
-| malvalette-garay | 0mm<br>8° | 0mm<br>9° | 0mm<br>7° | 0mm<br>4° | 0mm<br>2° | 0mm<br>6° | 0mm<br>7° | 0mm<br>6° | 0mm<br>-3° | 0mm<br>-2° |
-| monistrol | 0mm<br>8° | 0mm<br>9° | 0mm<br>7° | 0mm<br>5° | 0mm<br>4° | 0mm<br>7° | 0mm<br>6° | 1mm<br>6° | 0mm<br>-4° | 0mm<br>-2° |
-| monteil | 0mm<br>8° | 0mm<br>10° | 0mm<br>8° | 0mm<br>6° | 0mm<br>3° | 0mm<br>8° | 0mm<br>7° | 0mm<br>7° | 0mm<br>-0° | 0mm<br>-0° |
-| orcimont | 0mm<br>8° | 0mm<br>8° | 0mm<br>6° | 0mm<br>4° | 0mm<br>3° | 0mm<br>6° | 0mm<br>6° | 1mm<br>5° | 0mm<br>-4° | 0mm<br>-2° |
-| potager | 0mm<br>8° | 0mm<br>9° | 0mm<br>7° | 0mm<br>5° | 0mm<br>4° | 0mm<br>7° | 0mm<br>6° | 1mm<br>6° | 0mm<br>-4° | 0mm<br>-2° |
-| semene-chaud | 0mm<br>7° | 0mm<br>8° | 0mm<br>6° | 0mm<br>3° | 0mm<br>2° | 0mm<br>5° | 0mm<br>4° | 1mm<br>5° | 0mm<br>-5° | 0mm<br>-2° |
-| tirepeyre | 0mm<br>7° | 0mm<br>8° | 0mm<br>6° | 0mm<br>4° | 0mm<br>3° | 0mm<br>6° | 0mm<br>6° | 1mm<br>5° | 0mm<br>-4° | 0mm<br>-2° |
-| valprivas | 0mm<br>7° | 0mm<br>8° | 0mm<br>6° | 0mm<br>4° | 0mm<br>2° | 0mm<br>5° | 0mm<br>6° | 0mm<br>5° | 0mm<br>-2° | 0mm<br>-2° |
+| aurec-hermet | 0mm<br>9° | 0mm<br>9° | 0mm<br>8° | 0mm<br>4° | 0mm<br>0° | 0mm<br>4° | 2mm<br>5° | 5mm<br>6° | 1mm<br>4° | 2mm<br>4° |
+| bas-rochebaron | 0mm<br>8° | 0mm<br>9° | 0mm<br>9° | 0mm<br>6° | 0mm<br>2° | 0mm<br>5° | 1mm<br>6° | 4mm<br>6° | 0mm<br>6° | 0mm<br>5° |
+| beauzac-raide | 0mm<br>8° | 0mm<br>8° | 0mm<br>8° | 0mm<br>5° | 0mm<br>2° | 0mm<br>4° | 1mm<br>5° | 4mm<br>5° | 0mm<br>5° | 0mm<br>4° |
+| chambon-loire | 0mm<br>9° | 0mm<br>9° | 0mm<br>8° | 0mm<br>5° | 0mm<br>2° | 0mm<br>4° | 2mm<br>5° | 5mm<br>5° | 1mm<br>5° | 2mm<br>4° |
+| champeau | 0mm<br>8° | 0mm<br>9° | 0mm<br>7° | 0mm<br>4° | 0mm<br>-0° | 0mm<br>5° | 2mm<br>4° | 5mm<br>4° | 2mm<br>4° | 2mm<br>3° |
+| chazeaux | 0mm<br>8° | 0mm<br>9° | 0mm<br>7° | 0mm<br>4° | 0mm<br>0° | 0mm<br>4° | 1mm<br>4° | 5mm<br>5° | 3mm<br>3° | 2mm<br>3° |
+| malvalette-garay | 0mm<br>9° | 0mm<br>9° | 0mm<br>8° | 0mm<br>5° | 0mm<br>0° | 0mm<br>4° | 1mm<br>5° | 4mm<br>4° | 1mm<br>4° | 0mm<br>3° |
+| monistrol | 0mm<br>8° | 0mm<br>9° | 0mm<br>8° | 0mm<br>5° | 0mm<br>1° | 0mm<br>5° | 1mm<br>5° | 5mm<br>6° | 2mm<br>4° | 2mm<br>3° |
+| monteil | 0mm<br>9° | 0mm<br>10° | 0mm<br>8° | 0mm<br>6° | 0mm<br>2° | 0mm<br>6° | 1mm<br>6° | 4mm<br>6° | 0mm<br>6° | 0mm<br>5° |
+| orcimont | 0mm<br>8° | 0mm<br>9° | 0mm<br>7° | 0mm<br>4° | 0mm<br>1° | 0mm<br>4° | 1mm<br>4° | 5mm<br>5° | 2mm<br>4° | 2mm<br>3° |
+| potager | 0mm<br>8° | 0mm<br>9° | 0mm<br>8° | 0mm<br>5° | 0mm<br>1° | 0mm<br>5° | 1mm<br>5° | 5mm<br>5° | 2mm<br>4° | 2mm<br>3° |
+| semene-chaud | 0mm<br>8° | 0mm<br>9° | 0mm<br>6° | 0mm<br>3° | 0mm<br>-0° | 0mm<br>4° | 2mm<br>3° | 5mm<br>4° | 3mm<br>3° | 2mm<br>2° |
+| tirepeyre | 0mm<br>8° | 0mm<br>9° | 0mm<br>7° | 0mm<br>4° | 0mm<br>1° | 0mm<br>4° | 1mm<br>4° | 5mm<br>5° | 2mm<br>4° | 2mm<br>3° |
+| valprivas | 0mm<br>8° | 0mm<br>8° | 0mm<br>7° | 0mm<br>4° | 0mm<br>0° | 0mm<br>3° | 1mm<br>4° | 4mm<br>4° | 0mm<br>5° | 0mm<br>3° |
 
 Pluie quotidienne et température maximale. Les 5 premiers jours viennent d'AROME HD, les suivants d'ARPEGE ou du meilleur modèle disponible.
 

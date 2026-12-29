@@ -1,6 +1,6 @@
 # État météo — bassin de Monistrol-sur-Loire
 
-Généré le 2026-12-29 02:07 · prévisions du run `2026-12-29T02:04:11+00:00`
+Généré le 2026-12-29 15:28 · prévisions du run `2026-12-29T15:25:18+00:00`
 
 Journées météo calées 06h–06h UTC, comme les cumuls Météo-France.
 
@@ -8,20 +8,20 @@ Journées météo calées 06h–06h UTC, comme les cumuls Météo-France.
 
 | Station | alt | dist | 24 h | 7 j | 30 j | 90 j | Tmin | Tmax | 30 derniers jours |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|---|
-| Bas-En-Basset | 446 m | 5 km | 0.2 | 8.2 | 24.7 | 209.1 | 0.5 | 7.9 | `▁▁▁ ▁  ▁   ▁▁▁ ▁  ▁ ▁▃▁▁▂ ▁▁▁▁` |
-| Beauzac-Spc | 643 m | 5 km | 0.4 | 6.2 | 20.8 | 225.4 | – | – | ` ▁▁        ▁▁▂     ▁▁▃▁▁▂    ▁` |
-| Monistrol-Sur-Loire | 777 m | 5 km | 3.0 | 13.6 | 33.4 | 270.6 | 2.9 | 5.3 | ` ▁▁▁   ▁▁  ▁▁▁▁▁   ▁▁▃▁▁▃▁  ▁▂` |
-| Aurec-Sur-Loire-Spc | 820 m | 11 km | 2.0 | 10.6 | 28.4 | 267.4 | – | – | ` ▁▁ ▁   ▁ ▁▁▂▁ ▁ ▁  ▁▃▁▁▃ ▁ ▁▁` |
-| St-Romain-Lachalm | 902 m | 13 km | 3.3 | 23.2 | 60.5 | 317.6 | 2.6 | 4.4 | ` ▁▁        ▂▂▃▁▁   ▁▁▅▁▃▅▁ ▁▁▂` |
-| Tiranges | 603 m | 14 km | 0.6 | 6.4 | 30.4 | 227.0 | 4.1 | 7.9 | `▁   ▁ ▁    ▁▂▁ ▁  ▁▁▁▄▁▂▁ ▁▁▁▁` |
-| Retournac | 535 m | 15 km | 0.2 | 6.0 | 27.1 | 257.4 | 1.6 | 8.4 | ` ▁▁  ▁ ▁   ▁▂▁ ▁  ▁▁▁▄▁▂▁  ▁▁▁` |
-| Montfaucon-En-Velay-Spc | 919 m | 17 km | 2.4 | 19.6 | 51.6 | 260.0 | – | – | ` ▁▁        ▂▂▂▁▁   ▂▁▄▁▂▄▁ ▁▁▁` |
-| St-Pal-De-Chalencon | 960 m | 17 km | 1.2 | 10.9 | 35.8 | 219.7 | 2.2 | 4.3 | ` ▁         ▁▃▁ ▁   ▁▁▃▂▃▁   ▁▁` |
-| St-Bonnet-Le-Chateau_Sapc | 822 m | 18 km | 0.2 | 11.7 | 38.1 | 260.7 | 2.7 | 4.9 | ` ▁▁  ▁ ▁   ▁▃▁     ▁▁▅▂▂▃    ▁` |
-| Yssingeaux | 873 m | 18 km | 1.1 | 11.8 | 40.5 | 323.6 | 3.3 | 5.1 | ` ▁▁      ▁ ▁▁▁ ▁   ▁▁▆▁▂▂   ▁▁` |
-| St-Julien-Du-Pinet-Spc | 942 m | 19 km | 1.0 | 6.2 | 31.2 | 289.0 | – | – | ` ▁▁        ▁▂▁ ▁   ▁▁▆▁▂▁    ▁` |
-| Saint-Genest-Malifaux-Spc | 960 m | 20 km | 3.8 | 27.8 | 75.8 | 306.8 | – | – | ` ▁▁        ▂▄▄▁▁   ▂▁▄▂▄▅▁ ▁▁▂` |
-| Tence | 848 m | 21 km | 1.1 | 15.2 | 52.7 | 347.4 | 0.5 | 5.1 | ` ▁▁        ▁▂▂▁▁▁  ▄▁▄▁▂▄▁  ▁▁` |
+| Bas-En-Basset | 446 m | 5 km | 0.2 | 5.8 | 24.7 | 208.9 | 3.9 | 12.0 | `▁▁ ▁  ▁   ▁▁▁ ▁  ▁ ▁▃▁▁▂ ▁▁▁▁▁` |
+| Beauzac-Spc | 643 m | 5 km | 0.2 | 0.6 | 20.8 | 223.4 | – | – | `▁        ▁▁▂     ▁▁▃▁▁▂    ▁ ▁` |
+| Monistrol-Sur-Loire | 777 m | 5 km | 2.0 | 12.8 | 35.4 | 271.6 | 4.4 | 7.8 | `▁▁▁   ▁▁  ▁▁▁▁▁   ▁▁▃▁▁▃▁  ▁▂▁` |
+| Aurec-Sur-Loire-Spc | 820 m | 11 km | 0.0 | 4.4 | 29.6 | 268.2 | – | – | `▁ ▁   ▁ ▁▁▂▁ ▁ ▁  ▁▃▁▁▃ ▁ ▁▁▁ ` |
+| St-Romain-Lachalm | 902 m | 13 km | 1.5 | 18.8 | 62.0 | 318.0 | 3.7 | 7.5 | `▁▁        ▂▂▃▁▁   ▁▁▅▁▃▅▁ ▁▁▂▁` |
+| Tiranges | 603 m | 14 km | 0.2 | 3.4 | 30.6 | 227.2 | 4.9 | 11.4 | `   ▁ ▁    ▁▂▁ ▁  ▁▁▁▄▁▂▁ ▁▁▁▁▁` |
+| Retournac | 535 m | 15 km | 0.0 | 2.2 | 27.3 | 256.4 | 5.4 | 12.5 | `▁▁  ▁ ▁   ▁▂▁ ▁  ▁▁▁▄▁▂▁  ▁▁▁ ` |
+| Montfaucon-En-Velay-Spc | 919 m | 17 km | 0.0 | 4.8 | 52.0 | 255.4 | – | – | `▁        ▂▂▂▁▁   ▂▁▄▁▂▄▁ ▁▁▁▁ ` |
+| St-Pal-De-Chalencon | 960 m | 17 km | 0.7 | 3.9 | 36.5 | 220.4 | 3.1 | 6.1 | `▁         ▁▃▁ ▁   ▁▁▃▂▃▁   ▁▁▁` |
+| St-Bonnet-Le-Chateau_Sapc | 822 m | 18 km | 0.3 | 6.6 | 38.4 | 261.0 | 4.0 | 7.5 | `▁▁  ▁ ▁   ▁▃▁     ▁▁▅▂▂▃    ▁▁` |
+| Yssingeaux | 873 m | 18 km | 0.3 | 7.3 | 41.1 | 321.1 | 4.1 | 7.6 | `▁▁      ▁ ▁▁▁ ▁   ▁▁▆▁▂▂   ▁▁▁` |
+| St-Julien-Du-Pinet-Spc | 942 m | 19 km | 0.0 | 1.2 | 31.2 | 285.8 | – | – | `▁        ▁▂▁ ▁   ▁▁▆▁▂▁    ▁▁ ` |
+| Saint-Genest-Malifaux-Spc | 960 m | 20 km | 3.8 | 21.6 | 79.6 | 310.4 | – | – | `▁▁        ▂▄▄▁▁   ▂▁▄▂▄▅▁ ▁▁▂▂` |
+| Tence | 848 m | 21 km | 0.7 | 11.3 | 53.4 | 344.2 | 4.3 | 7.3 | `▁▁        ▁▂▂▁▁▁  ▄▁▄▁▂▄▁  ▁▁▁` |
 
 Cumuls en mm, arrêtés à la dernière journée complète de chaque station.
 
@@ -50,20 +50,20 @@ Bilan = pluie − évapotranspiration de référence, en mm. Humidité du sol en
 
 | Point | 29/12 | 30/12 | 31/12 | 01/01 | 02/01 | 03/01 | 04/01 | 05/01 | 06/01 | 07/01 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| aurec-hermet | 0mm<br>8° | 0mm<br>9° | 0mm<br>8° | 12mm<br>8° | 14mm<br>11° | 4mm<br>6° | 0mm<br>2° | 4mm<br>6° | 13mm<br>3° | 0mm<br>2° |
-| bas-rochebaron | 0mm<br>8° | 0mm<br>10° | 0mm<br>8° | 11mm<br>8° | 13mm<br>11° | 2mm<br>7° | 0mm<br>3° | 2mm<br>6° | 5mm<br>4° | 0mm<br>4° |
-| beauzac-raide | 0mm<br>7° | 0mm<br>10° | 0mm<br>6° | 8mm<br>7° | 13mm<br>10° | 6mm<br>5° | 2mm<br>0° | 3mm<br>5° | 4mm<br>2° | 0mm<br>3° |
-| chambon-loire | 0mm<br>8° | 0mm<br>9° | 0mm<br>8° | 11mm<br>7° | 13mm<br>11° | 4mm<br>6° | 0mm<br>2° | 4mm<br>6° | 13mm<br>3° | 0mm<br>2° |
-| champeau | 0mm<br>6° | 0mm<br>9° | 0mm<br>6° | 9mm<br>8° | 13mm<br>9° | 13mm<br>5° | 8mm<br>-1° | 2mm<br>4° | 10mm<br>2° | 0mm<br>0° |
-| chazeaux | 0mm<br>6° | 0mm<br>9° | 0mm<br>6° | 9mm<br>8° | 13mm<br>9° | 6mm<br>5° | 2mm<br>0° | 4mm<br>5° | 8mm<br>2° | 0mm<br>1° |
-| malvalette-garay | 0mm<br>6° | 0mm<br>9° | 0mm<br>6° | 15mm<br>7° | 14mm<br>10° | 2mm<br>6° | 0mm<br>2° | 3mm<br>5° | 8mm<br>2° | 0mm<br>2° |
-| monistrol | 0mm<br>8° | 0mm<br>10° | 0mm<br>7° | 9mm<br>9° | 13mm<br>10° | 6mm<br>6° | 2mm<br>1° | 2mm<br>5° | 10mm<br>3° | 0mm<br>2° |
-| monteil | 0mm<br>8° | 0mm<br>11° | 0mm<br>8° | 11mm<br>8° | 13mm<br>11° | 6mm<br>7° | 2mm<br>2° | 3mm<br>6° | 4mm<br>4° | 0mm<br>4° |
-| orcimont | 0mm<br>6° | 0mm<br>9° | 0mm<br>6° | 9mm<br>8° | 13mm<br>10° | 6mm<br>5° | 2mm<br>0° | 2mm<br>4° | 10mm<br>2° | 0mm<br>1° |
-| potager | 0mm<br>7° | 0mm<br>10° | 0mm<br>7° | 9mm<br>9° | 13mm<br>10° | 6mm<br>6° | 2mm<br>1° | 2mm<br>5° | 10mm<br>3° | 0mm<br>1° |
-| semene-chaud | 0mm<br>6° | 0mm<br>8° | 0mm<br>5° | 9mm<br>7° | 13mm<br>9° | 13mm<br>4° | 8mm<br>-0° | 4mm<br>4° | 8mm<br>1° | 0mm<br>0° |
-| tirepeyre | 0mm<br>6° | 0mm<br>9° | 0mm<br>6° | 9mm<br>8° | 13mm<br>10° | 6mm<br>5° | 2mm<br>0° | 2mm<br>4° | 10mm<br>2° | 0mm<br>1° |
-| valprivas | 0mm<br>6° | 0mm<br>8° | 0mm<br>6° | 11mm<br>6° | 14mm<br>9° | 2mm<br>5° | 0mm<br>1° | 2mm<br>4° | 5mm<br>2° | 0mm<br>2° |
+| aurec-hermet | 0mm<br>8° | 0mm<br>9° | 0mm<br>8° | 7mm<br>7° | 10mm<br>10° | 5mm<br>3° | 2mm<br>5° | 2mm<br>6° | 3mm<br>2° | 0mm<br>1° |
+| bas-rochebaron | 0mm<br>8° | 0mm<br>10° | 1mm<br>8° | 5mm<br>7° | 11mm<br>10° | 1mm<br>3° | 2mm<br>6° | 2mm<br>6° | 3mm<br>3° | 0mm<br>2° |
+| beauzac-raide | 0mm<br>7° | 0mm<br>10° | 0mm<br>6° | 4mm<br>6° | 11mm<br>9° | 5mm<br>2° | 1mm<br>4° | 3mm<br>6° | 3mm<br>2° | 0mm<br>1° |
+| chambon-loire | 0mm<br>8° | 0mm<br>9° | 1mm<br>7° | 5mm<br>7° | 11mm<br>9° | 5mm<br>3° | 2mm<br>5° | 2mm<br>6° | 3mm<br>2° | 0mm<br>1° |
+| champeau | 0mm<br>6° | 0mm<br>8° | 1mm<br>6° | 5mm<br>7° | 13mm<br>8° | 9mm<br>1° | 2mm<br>4° | 3mm<br>4° | 4mm<br>0° | 0mm<br>-0° |
+| chazeaux | 0mm<br>6° | 0mm<br>8° | 1mm<br>6° | 5mm<br>7° | 11mm<br>8° | 5mm<br>2° | 1mm<br>4° | 3mm<br>5° | 6mm<br>1° | 0mm<br>-0° |
+| malvalette-garay | 0mm<br>7° | 1mm<br>8° | 0mm<br>6° | 7mm<br>7° | 11mm<br>9° | 1mm<br>2° | 2mm<br>5° | 2mm<br>5° | 2mm<br>2° | 0mm<br>0° |
+| monistrol | 0mm<br>8° | 0mm<br>9° | 1mm<br>7° | 5mm<br>8° | 11mm<br>9° | 5mm<br>2° | 1mm<br>4° | 2mm<br>6° | 4mm<br>2° | 0mm<br>1° |
+| monteil | 0mm<br>8° | 0mm<br>10° | 1mm<br>8° | 5mm<br>7° | 11mm<br>10° | 5mm<br>3° | 1mm<br>5° | 3mm<br>7° | 3mm<br>4° | 0mm<br>2° |
+| orcimont | 0mm<br>6° | 0mm<br>9° | 1mm<br>6° | 5mm<br>7° | 11mm<br>8° | 5mm<br>2° | 1mm<br>4° | 2mm<br>5° | 4mm<br>1° | 0mm<br>-0° |
+| potager | 0mm<br>7° | 0mm<br>9° | 1mm<br>7° | 5mm<br>8° | 11mm<br>9° | 5mm<br>2° | 1mm<br>4° | 2mm<br>6° | 4mm<br>2° | 0mm<br>0° |
+| semene-chaud | 0mm<br>5° | 0mm<br>8° | 1mm<br>5° | 5mm<br>6° | 13mm<br>8° | 9mm<br>1° | 2mm<br>4° | 3mm<br>4° | 6mm<br>0° | 0mm<br>-1° |
+| tirepeyre | 0mm<br>6° | 0mm<br>9° | 1mm<br>6° | 5mm<br>7° | 11mm<br>8° | 5mm<br>2° | 1mm<br>4° | 2mm<br>5° | 4mm<br>1° | 0mm<br>-0° |
+| valprivas | 0mm<br>6° | 1mm<br>8° | 1mm<br>6° | 5mm<br>5° | 13mm<br>9° | 1mm<br>2° | 2mm<br>4° | 2mm<br>5° | 3mm<br>2° | 0mm<br>0° |
 
 Pluie quotidienne et température maximale. Les 5 premiers jours viennent d'AROME HD, les suivants d'ARPEGE ou du meilleur modèle disponible.
 
